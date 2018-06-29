@@ -3,7 +3,7 @@ Question 1
 # Linear Discriminant Analysis
 
 ### Source code:
-### Soucre code ### [here](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/prblem1-linearregression.py)
+### Soucre code [here](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/prblem1-linearregression.py)
 ![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/3.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/3.PNG)
 ### Result Screenshot
 ![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/4.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/4.PNG)
