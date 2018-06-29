@@ -1,5 +1,4 @@
-Lab 2
-Question 1
+#Question 1
 # Linear Discriminant Analysis
 
 ### Source code:
