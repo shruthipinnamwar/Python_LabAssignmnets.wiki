@@ -3,6 +3,7 @@ Question 1
 # Linear Discriminant Analysis
 
 ### Source code:
+### Soucre code ### [here](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/prblem1-linearregression.py)
 ![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/3.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/3.PNG)
 ### Result Screenshot
 ![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/4.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/4.PNG)
@@ -21,6 +22,7 @@ Question 1
 # Question 3
 # NLTK
 ### Source code:
+### Source code [here](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/prblem3-nlp.py)
 ![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/1.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/1.PNG)
 ### Result Screenshot
 ![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/2.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/2.PNG)
