@@ -23,6 +23,6 @@
 ### Source code:
 ### Steps: Here I am importing a text file and applying tokenezing,lemmatizing, POS tagging to exclude verbs and also have taken an array of unnecessary words which I want to exclude. Then I applied bigrams, counted frequency of each bigram, printed sentences which have most common words(high frequency words from above)
 ### Source code [here](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/prblem3-nlp.py)
-![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/1.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/1.PNG)
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/7.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/7.PNG)
 ### Result Screenshot
-![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/2.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/2.PNG)
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/8.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/8.PNG)
