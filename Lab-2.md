@@ -38,5 +38,10 @@
 
 # Question 4
 # K Nearest Neighbors
+### Source code [here](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/Four.py)
+### Result screenshot
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/FourResult.png]
+(https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/FourResult.png)
 ### When we use the k nearest neighbor algorithm, the value we assign to k is very important.
-### When k is larger, the accuracy of the algorithm is higher.  This is due to the fact that there are more centroids and, therefore, more clusters.  More clusters means that each point gets, if not the best possible fit, a very good, very accurate fit (even if it is not perfect.)  Meanwhile, fewer centroids lead to fewer clusters, which lead to points being assigned to inaccurate clusters because there is nothing better to put them in.
+### Of course, we cannot achieve 100 percent accuracy in a real world situation, but we can come very, very close.  From my experiment (using the K nearest neighbors source code from class and changing the parameters) I found that the best accuracy was found in between 40 nearest neighbors and 60 nearest neighbors. Before that it is slightly worse and after that it is dramatically worse. The conclusion we can draw from this is that overspecialization is not good for a k nearest neighbors algorithm, and neither is only a few centroids.  The ideal is to find a happy medium.
+### References: In class source code
