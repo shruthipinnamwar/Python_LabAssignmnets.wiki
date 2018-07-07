@@ -22,9 +22,11 @@
 ### Source code:
 ### Steps: I chose a dataset, loaded the set into x and y variables, and split the data into testing and training data.  I then applied SVC using the linear kernel and using the rbf kernel.  I then plotted the data and observed the differences between the two kernels.
 ### Source code [here] (https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/Two.py)
+### Result screenshot
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/twoScreencap3.png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/twoScreencap3.png)
 ### References : https://stats.stackexchange.com/questions/73032/linear-kernel-and-non-linear-kernel-for-support-vector-machine
 # Two factors
-### LInear kernel optimization is faster
+### Linear kernel optimization is faster
 ### Nonlinear kernels tend to be better at predicting performance
 
 # Question 3
