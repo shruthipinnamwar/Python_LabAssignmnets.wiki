@@ -40,8 +40,7 @@
 # K Nearest Neighbors
 ### Source code [here](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/Four.py)
 ### Result screenshot
-![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/FourResult.png]
-(https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/FourResult.png)
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/FourResult.png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/lab2/documentation/FourResult.png)
 ### When we use the k nearest neighbor algorithm, the value we assign to k is very important.
 ### Of course, we cannot achieve 100 percent accuracy in a real world situation, but we can come very, very close.  From my experiment (using the K nearest neighbors source code from class and changing the parameters) I found that the best accuracy was found in between 40 nearest neighbors and 60 nearest neighbors. Before that it is slightly worse and after that it is dramatically worse. The conclusion we can draw from this is that overspecialization is not good for a k nearest neighbors algorithm, and neither is only a few centroids.  The ideal is to find a happy medium.
 ### References: In class source code
