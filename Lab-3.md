@@ -1,0 +1,32 @@
+Deep Learning Lab 3
+Logistic Regression
+## Source Code : 
+## Machine Learning dataset : http://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+%28Diagnostic%29
+The data set has data about Breast Cancer. The colums are : 
+* # sample code number
+* # clump thickness
+* # uniformity of cell size
+* # uniformity of cell shape
+* # marginal adhesion
+* # single epithelial cell size
+* # bare nuclei
+* # bland chromatin
+* # normal nucleoli
+* # mitoses
+* # class (2 = benign, 4 = malignant)
+### The value in the last column represents what type of cancer it is
+### 2 = benign
+### 4 = malign
+## Source Code Screenshot 
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/1.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/1.PNG)
+## Result Screenshot : 
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/2.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/2.PNG)
+
+## Changing the Hyperameters:
+### Here Iam changing the hyperamteres like Learning rate to 0.3 and iterations to 1000
+### However, when I compare the results of both,I could not find any difference in the Accuracy.
+### Both are 67%
+## Source Code Screenshot
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/3.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/3.PNG)
+## Result Screenshot : 
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/4.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/4.PNG) 
