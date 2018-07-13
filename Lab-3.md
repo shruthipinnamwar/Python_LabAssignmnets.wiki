@@ -37,5 +37,19 @@ The logistic regression model is implemented using TensorFlow. Overall accuracy 
 ![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/.png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/png.png) 
 
 
-Problem 2:
-....................................................
+Problem 2: Word embedding
+## Source code: https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Word2Vec.py
+## Dataset: https://www.gutenberg.org/files/1063/1063-h/1063-h.htm
+## Hyperparameters:
+### I reduced the embedding size from 150 to 10.  Not only did it make the program run much faster, it made the loss at almost every step significantly smaller.
+### I changed the model learning rate from 0.01 to 0.50.  The program ran at about the same speed, and the loss was larger at first--but as the program ran, the loss decreased from the original model learning rate.
+### I changed the valid size from 16 to 5.  
+## Source code screenshots: 
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Scrn1.png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Scrn1.png)
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/scrn2.png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/scrn2.png)
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Scrn1.png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Scrn1.png)
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/scrn3.png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/scrn3.png)
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/scrn4.png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/scrn4.png)
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/scrn5.png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/scrn5.png)
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/scrn6.png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/scrn6.png)
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/scrn7.png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/scrn7.png)
