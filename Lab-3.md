@@ -31,5 +31,5 @@
 ## Result Screenshot : 
 ![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/4.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/4.PNG) 
 ## Tensor Board: 
-![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/PNG(1).PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/PNG(1).PNG)
-![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/PNG.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/PNG.PNG) 
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/png%20(1).png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/png%20(1).png)
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/.png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/png.png) 
