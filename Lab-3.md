@@ -35,3 +35,7 @@ The logistic regression model is implemented using TensorFlow. Overall accuracy 
 ## Tensor Board: 
 ![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/png%20(1).png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/png%20(1).png)
 ![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/.png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/png.png) 
+
+
+Problem 2:
+....................................................
