@@ -2,18 +2,18 @@ Deep Learning Lab 3
 Logistic Regression
 ## Source Code : 
 ## Machine Learning dataset : http://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+%28Diagnostic%29
-The data set has data about Breast Cancer. The colums are : 
-* # sample code number
-* # clump thickness
-* # uniformity of cell size
-* # uniformity of cell shape
-* # marginal adhesion
-* # single epithelial cell size
-* # bare nuclei
-* # bland chromatin
-* # normal nucleoli
-* # mitoses
-* # class (2 = benign, 4 = malignant)
+### The data set has data about Breast Cancer. The colums are : 
+*  sample code number
+*  clump thickness
+*  uniformity of cell size
+*  uniformity of cell shape
+*  marginal adhesion
+* single epithelial cell size
+*  bare nuclei
+*  bland chromatin
+*  normal nucleoli
+*  mitoses
+*  class (2 = benign, 4 = malignant)
 ### The value in the last column represents what type of cancer it is
 ### 2 = benign
 ### 4 = malign
