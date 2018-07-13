@@ -1,5 +1,5 @@
-Deep Learning Lab 3
-Logistic Regression
+# Deep Learning Lab 3
+# Problem 1 Logistic Regression: 
 ## Source Code : 
 ## Machine Learning dataset : http://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+%28Diagnostic%29
 ### The data set has data about Breast Cancer. The colums are : 
@@ -30,3 +30,6 @@ Logistic Regression
 ![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/3.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/3.PNG)
 ## Result Screenshot : 
 ![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/4.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/4.PNG) 
+## Tensor Board: 
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/PNG(1).PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/PNG(1).PNG)
+![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/PNG.PNG](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/PNG.PNG) 
