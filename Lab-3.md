@@ -1,4 +1,10 @@
 # Deep Learning Lab 3
+### By,
+### Pinnamwar Shruthi
+### Class Id 25
+### Williams,Katherine Elizabeth
+### Class Id 39
+
 # Problem 1 Logistic Regression: 
 ## Source Code : https://github.com/shruthipinnamwar/Python_LabAssignmnets/tree/master/DL%20Lab-3/Source%20Code%201-Logistic%20Regression
 ## Machine Learning dataset : http://archive.ics.uci.edu/ml/datasets/Breast+Cancer+Wisconsin+%28Diagnostic%29
