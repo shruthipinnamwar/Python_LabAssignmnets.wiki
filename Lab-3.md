@@ -37,7 +37,11 @@ The logistic regression model is implemented using TensorFlow. Overall accuracy 
 ![https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/.png](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Documenation/png.png) 
 References : http://archive.ics.uci.edu/ml/datasets
 
-Problem 2: Word embedding
+***
+
+***
+
+# Problem 2: Word embedding
 ## Source code: https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab-3/Word2Vec.py
 ## Dataset: https://www.gutenberg.org/files/1063/1063-h/1063-h.htm
 ## Hyperparameters:
