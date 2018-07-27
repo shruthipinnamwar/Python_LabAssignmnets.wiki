@@ -1,4 +1,4 @@
-Welcome to the deep learning lab 4 wiki!
+# Welcome to the deep learning lab 4 wiki!
 # Objective : comparing the accuracy, loss results obtained from applying CNN, RNN and LSTM on the same data set.
 # Solution : Used CNN method, LSTM Method and SimpleRNN Method . Used IMDB dataset which has data about movie reviews
 # Steps involved :
@@ -23,20 +23,32 @@ https://github.com/keras-team/keras/blob/master/examples/imdb_cnn.py
 
 
 # CNN
+### Result :
+### Loss: 0.5945 
+### Accuracy: 0.7510 
+
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/0.1.PNG)
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/0.PNG)
 # RNN
+### Result : 
+### Loss : 0.4106148838996887
+### Accuracy : 0.8142800045013427
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/1.1.PNG)
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/1.PNG)
 # LSTM
+### Result : 
+### Loss : 0.371013445854187
+### Accuracy :0.83635999917984
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/2.1.PNG)
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/2.PNG)
-![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/3.1.PNG)
-![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/3.PNG)
+
+# When we compare the results of all the 3 models, LSTM has high accuracy and low loss compared to CNN and RNN.
+# RNN has high accuracy compared to CNN.
+# Processing time was also low for LSTM. SO we can infer that LSTM is optimal model for text classification.
 
 
-
-
+***
+***
 
 # Problem 4
 ## Source code: [https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/CNNmodel.py](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/CNNmodel.py)
@@ -49,3 +61,4 @@ https://github.com/keras-team/keras/blob/master/examples/imdb_cnn.py
 ## Data comparison:
 [https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/Lab4Problem4_data.xlsx](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/Lab4Problem4_data.xlsx)
 ## References: [CIFAR-10 dataset taken from Learning Multiple Layers of Features from Tiny Images, Alex Krizhevsky, 2009](https://www.cs.toronto.edu/~kriz/cifar.html)
+***
