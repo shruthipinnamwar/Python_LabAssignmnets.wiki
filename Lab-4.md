@@ -1,6 +1,8 @@
 # Welcome to the deep learning lab 4 wiki!
-# Objective : comparing the accuracy, loss results obtained from applying CNN, RNN and LSTM on the same data set.
-# Solution : Used CNN method, LSTM Method and SimpleRNN Method . Used IMDB dataset which has data about movie reviews
+# Objective : 
+### Comparing the accuracy, loss results obtained from applying CNN, RNN and LSTM on the same data set.
+# Solution :
+### Used CNN method, LSTM Method and SimpleRNN Method . Used IMDB dataset which has data about movie reviews
 # Steps involved :
 ### *  Importing Libraries
 ### *  Importing the dataset(same for all).
@@ -17,9 +19,10 @@ https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%2
 https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Source/RNN.py
 https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Source/LSTM.py
 # References : 
-https://github.com/keras-team/keras/blob/master/examples/cifar10_cnn.py
-https://elitedatascience.com/keras-tutorial-deep-learning-in-python
-https://github.com/keras-team/keras/blob/master/examples/imdb_cnn.py
+* https://github.com/keras-team/keras/blob/master/examples/cifar10_cnn.py
+* https://elitedatascience.com/keras-tutorial-deep-learning-in-python
+* https://github.com/keras-team/keras/blob/master/examples/imdb_cnn.py
+# Observations : https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/lab4observations.xlsx
 
 
 # CNN
