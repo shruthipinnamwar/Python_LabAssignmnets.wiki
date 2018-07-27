@@ -1,5 +1,18 @@
 Welcome to the deep learning lab 4 wiki!
 
+![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/0.PNG)
+![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/0.1.PNG)
+![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/1.PNG)
+![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/1.1.PNG)
+![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/2.PNG)
+![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/2.1.PNG)
+![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/3.PNG)
+![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/3.1.PNG)
+
+
+
+
+
 # Problem 4
 ## Source code: [https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/CNNmodel.py](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/CNNmodel.py)
 ![Screenshot1](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/Lab4Problem4_screenshot1.png)
