@@ -1,13 +1,36 @@
 Welcome to the deep learning lab 4 wiki!
+# Objective : comparing the accuracy, loss results obtained from applying CNN, RNN and LSTM on the same data set.
+# Solution : Used CNN method, LSTM Method and SimpleRNN Method . Used IMDB dataset which has data about movie reviews
+# Steps involved :
+### *  Importing Libraries
+### *  Importing the dataset(same for all).
+### *  Setting Parameters
+### *  Loading the data
+### *  Training
+### *  Testing
+### *  Building Model
+### *  Adding Sigmoid or necessary functions
+### *  Optimizer(Adams used)
+### *  Evalauting Accuracy
+# SOurce Code :
+https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Source/CNN.py
+https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Source/RNN.py
+https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Source/LSTM.py
+# References : 
+https://github.com/keras-team/keras/blob/master/examples/cifar10_cnn.py
+https://elitedatascience.com/keras-tutorial-deep-learning-in-python
+https://github.com/keras-team/keras/blob/master/examples/imdb_cnn.py
 
-![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/0.PNG)
+
+
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/0.1.PNG)
-![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/1.PNG)
+![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/0.PNG)
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/1.1.PNG)
-![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/2.PNG)
+![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/1.PNG)
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/2.1.PNG)
-![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/3.PNG)
+![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/2.PNG)
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/3.1.PNG)
+![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/3.PNG)
 
 
 
