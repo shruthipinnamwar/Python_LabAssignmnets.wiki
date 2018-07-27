@@ -22,11 +22,13 @@ https://elitedatascience.com/keras-tutorial-deep-learning-in-python
 https://github.com/keras-team/keras/blob/master/examples/imdb_cnn.py
 
 
-
+# CNN
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/0.1.PNG)
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/0.PNG)
+# RNN
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/1.1.PNG)
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/1.PNG)
+# LSTM
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/2.1.PNG)
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/2.PNG)
 ![](https://github.com/shruthipinnamwar/Python_LabAssignmnets/blob/master/DL%20Lab%204/lab4/Documentation/3.1.PNG)
